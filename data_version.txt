@@ -1,4 +1,4 @@
 latest_date=2026-12-11
-updated_at=2026-12-11 12:38:00 CST
+updated_at=2026-12-12 12:26:54 CST
 rows=133064
 symbols=51
